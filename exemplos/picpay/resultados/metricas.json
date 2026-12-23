@@ -1,0 +1,35 @@
+{
+  "rotulos_usados": 288,
+  "treino": 230,
+  "teste": 58,
+  "semente": 2026,
+  "C_escolhido": 5,
+  "teste_holdout": {
+    "acuracia": 0.5862,
+    "f1_macro": 0.5389,
+    "recall_alta": 0.8636,
+    "precisao_alta": 0.6552,
+    "n": 58
+  },
+  "validacao_cruzada_5x5": {
+    "recall_alta_medio": 0.7725,
+    "desvio": 0.0204
+  },
+  "na_operacao": {
+    "graves_no_teste": 22,
+    "graves_encontrados": 19,
+    "graves_que_foram_para_baixa": 0,
+    "marcados_alta": 29,
+    "alarmes_a_mais": 10
+  },
+  "fila": {
+    "total": 1685,
+    "Alta": 558,
+    "Média": 720,
+    "Baixa": 407
+  },
+  "gravidade_x_saida": {
+    "razao_alta_sobre_baixa": 4.8,
+    "p_valor_qui_quadrado": 9.745220300742963e-05
+  }
+}
