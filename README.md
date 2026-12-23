@@ -118,6 +118,6 @@ tests/                    testes, incluindo a reprodução dos números do TCC
 
 ## Autoria
 
-Ilana García · Capstone PADS, Insper, 2026 · [github.com/lanadeilana](https://github.com/lanadeilana)
+Lana García · Capstone PADS, Insper, 2026 · [github.com/lanadeilana](https://github.com/lanadeilana)
 
 Licença MIT: pode usar, adaptar e citar.
